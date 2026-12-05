@@ -252,6 +252,16 @@ Potential improvements include:
 - Support for multiple input files.
 - More comprehensive integration testing.
 
+## Git Branching Strategy
+
+This project uses the following Git branching strategy:
+
+- **main:** Contains the stable version of the application.
+- **develop:** Used to integrate completed features before merging into main.
+- **feature/order-processing:** Used to implement the order processing functionality.
+
+Completed features are merged into develop, and the tested develop branch is subsequently merged into main.
+
 ## 14. Author
 
 Developed as a C# order-processing application demonstrating JSON processing, business-rule implementation, LINQ reporting, file management and automated testing.
