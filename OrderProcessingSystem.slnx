@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="OrderProcessingSystem.Tests/OrderProcessingSystem.Tests.csproj" />
+  <Project Path="OrderProcessingSystem/OrderProcessingSystem.csproj" />
+</Solution>

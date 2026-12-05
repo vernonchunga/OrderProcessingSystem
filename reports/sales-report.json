@@ -1,0 +1,33 @@
+{
+  "TotalSales": 3627.5000,
+  "TotalOrders": 5,
+  "TotalCustomers": 3,
+  "TopCustomers": [
+    {
+      "CustomerName": "John Banda",
+      "TotalSpent": 1820.0000
+    },
+    {
+      "CustomerName": "Mary Phiri",
+      "TotalSpent": 1612.5000
+    },
+    {
+      "CustomerName": "Peter Zulu",
+      "TotalSpent": 195.00
+    }
+  ],
+  "SalesPerDay": [
+    {
+      "Date": "2026-12-01T00:00:00",
+      "TotalSales": 1520.0000
+    },
+    {
+      "Date": "2026-12-02T00:00:00",
+      "TotalSales": 1215.0000
+    },
+    {
+      "Date": "2026-12-03T00:00:00",
+      "TotalSales": 892.5000
+    }
+  ]
+}
